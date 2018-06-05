@@ -11,7 +11,7 @@ Joyce 6/4/18
 
 [`vis.js` examples](http://visjs.org/network_examples.html) -- lots of examples, the [physics configuration](http://visjs.org/examples/network/physics/physicsConfiguration.html) interface is particularly useful for testing out different layout options
 
-[`vizNetwork::visIgraph() example](https://www.rdocumentation.org/packages/visNetwork/versions/2.0.3/topics/visNetwork-igraph) -- this functions looks very promising for two key reasons: 1) it speeds up the rendering of networks, which can be slow; 2) since a sensible layout is already determined `vizNetwork`'s physics simulation can be turned off, which enables one to move nodes around without affecting all the other nodes. (If you turn off the physics simulation without a predetermined network layout, you will end up with a random, messy collection of nodes.)
+[`vizNetwork::visIgraph()` example](https://www.rdocumentation.org/packages/visNetwork/versions/2.0.3/topics/visNetwork-igraph) -- this functions looks very promising for two key reasons: 1) it speeds up the rendering of networks, which can be slow; 2) since a sensible layout is already determined `vizNetwork`'s physics simulation can be turned off, which enables one to move nodes around without affecting all the other nodes. (If you turn off the physics simulation without a predetermined network layout, you will end up with a random, messy collection of nodes.)
 
 [example of greying out distance nodes](https://rstudio-pubs-static.s3.amazonaws.com/157501_93a72a58ec614946901e10edf78c1384.html) (can be set by degree) -- this is a nice feature since looking at the whole network at once can be overwhelming
 
