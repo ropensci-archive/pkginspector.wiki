@@ -6,3 +6,6 @@ Joyce 6/4/18
 
 [`vizNetwork`](https://datastorm-open.github.io/visNetwork/) -- R implementation of [vis.js](http://visjs.org/showcase/index.html) JavaScript library for drawing interactive network visualizations
 
+**Omayma's Notes**
+
+[`networkD3`](http://christophergandrud.github.io/networkD3/) -- D3 JavaScript Network Graphs from R
