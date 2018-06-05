@@ -1,6 +1,4 @@
-Joyce 6/4/18
-
-## `vizNetwork`
+### `vizNetwork`
 
 [`vizNetwork`](https://datastorm-open.github.io/visNetwork/) -- R implementation of [vis.js](http://visjs.org/showcase/index.html) JavaScript library for drawing interactive network visualizations (called by `drake` and `DependenciesGraph`)
 
@@ -19,6 +17,6 @@ Notes: [`DependenciesGraph`](https://github.com/datastorm-open/DependenciesGraph
 
 I also checked out [`mvbutils::foodweb`](https://www.rdocumentation.org/packages/mvbutils/versions/2.7.4.1/topics/foodweb) -- the function used by `DependenciesGraph::funDependencies` to find functions. It also is generally not working for me. I get lots of errors and occasionally only the exported functions, but haven't tried all the parameters. 
 
-**Omayma's Notes**
+### `networkD3`
 
 [`networkD3`](http://christophergandrud.github.io/networkD3/) -- D3 JavaScript Network Graphs from R
