@@ -16,6 +16,8 @@
 
 ### Examples of functions picked up that probably shouldn't be
 
+`_` appears as a function in many, but not all, packages (easy to filter out)
+
 **`purrr::lift_dv`**
 
   * `do.call("..f", c(.x, defaults, list(...)))`   (picked up as `???::..f`)
