@@ -1,6 +1,7 @@
 ![function dependencies](https://github.com/jtr13/images/blob/master/pkginspector2.png)
 
-### Changes to functions created at #unconf18 (not including bug fixes, new functions)
+### Changes to functions created at #unconf18
+(not including bug fixes, new functions)
 
 6/6/18
 
